@@ -107,3 +107,7 @@ python3 evals/triggers.py
 ```
 
 The prompt appears in `prompt.md`, this README and `skills/debug-me/SKILL.md`. `test_convert.py` fails if they differ.
+
+## License
+
+[MIT](LICENSE)
