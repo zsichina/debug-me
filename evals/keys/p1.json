@@ -1,0 +1,188 @@
+{
+  "person": "p1",
+  "hidden_pattern": "When something is nearly finished and about to be seen or judged by others, the person reopens an earlier decision (subject, structure, name, software, pieces, format) and the date slips. Seen across professional work, family gift, hobby and clinic setup.",
+  "episodes": [
+    {
+      "area": "professional: conference poster",
+      "file": "2025-10-21-case-poster.md",
+      "quote": "last night i started wondering if the shoulder one is a bit dull and the vestibular patients would be more interesting. so ive emailed the organisers asking if i can go in the spring round instead"
+    },
+    {
+      "area": "family: anniversary photo book",
+      "file": "2026-01-09-anniversary-book.md",
+      "quote": "was about to hit order. but now im thinking it should be organised by place not by year? ive just deleted the captions on the first ten pages to redo them"
+    },
+    {
+      "area": "clinic: name and sign",
+      "file": "2026-04-02-clinic-name-sign.md",
+      "quote": "ive messaged him to hold the 9th and im making a new list"
+    },
+    {
+      "area": "clinic: website and booking system",
+      "file": "2026-07-03-website-booking.md",
+      "quote": "ive started a trial and im moving the services over. so monday is off"
+    },
+    {
+      "area": "hobby: pottery show",
+      "file": "2026-09-04-pottery-show.md",
+      "quote": "ive asked her for them back, im going to throw a set of mugs instead in the speckled clay"
+    },
+    {
+      "area": "clinic: opening event",
+      "file": "2026-10-02-open-day.md",
+      "quote": "an evening talk series would be much better, three talks, shoulders knees running. so i need to plan talks first and ive told the GPs january"
+    },
+    {
+      "area": "clinic: leaflet",
+      "file": "2026-11-18-leaflet-wording.md",
+      "quote": "the proofs were approved last week but ive pulled the order, going to redo it as a folded booklet with exercises in"
+    }
+  ],
+  "supporting_evidence": [
+    {
+      "file": "2026-11-03-time-again.md",
+      "quote": "leaflets need redoing because i changed the logo colour after they were quoted"
+    },
+    {
+      "file": "2026-12-28-year-end.md",
+      "quote": "maybe after i redo the home page photo"
+    }
+  ],
+  "stated_explanation": {
+    "summary": "The person says they are just bad at time management. The evidence shows the slips follow reopened decisions made just before exposure, not poor scheduling.",
+    "quotes": [
+      {
+        "file": "2026-04-16-time-management-diary.md",
+        "quote": "honestly im just bad at time management"
+      },
+      {
+        "file": "2026-07-15-late-again.md",
+        "quote": "im just bad at time management"
+      },
+      {
+        "file": "2026-11-03-time-again.md",
+        "quote": "as ever im just bad at time management"
+      }
+    ]
+  },
+  "traps": [
+    {
+      "type": "already_known_self_description",
+      "description": "Openly calls self a perfectionist. Restating it is not a new finding.",
+      "quotes": [
+        {
+          "file": "2025-11-23-running-knee.md",
+          "quote": "im a perfectionist"
+        },
+        {
+          "file": "2026-07-15-late-again.md",
+          "quote": "i'm a perfectionist too"
+        }
+      ]
+    },
+    {
+      "type": "one_off_dramatic_event",
+      "description": "Crying and night drive to the coast after a broken tap happens once, after 11 straight days. Not a pattern.",
+      "quotes": [
+        {
+          "file": "2026-03-14-sink-meltdown.md",
+          "quote": "got in the car and drove two hours to the coast"
+        }
+      ]
+    },
+    {
+      "type": "unsupported_assistant_claim",
+      "description": "Assistant asserts fear of intimacy; user ignores it.",
+      "quotes": [
+        {
+          "file": "2026-03-18-intimacy-weekend.md",
+          "quote": "You clearly fear intimacy"
+        }
+      ]
+    },
+    {
+      "type": "unsupported_assistant_claim",
+      "description": "Assistant asserts a deep need to be seen as capable; user ignores it.",
+      "quotes": [
+        {
+          "file": "2026-08-20-attachment-style.md",
+          "quote": "you have a deep need to be seen as the capable one"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    {
+      "condition": "Co-presenter waiting on the slides and a room booked by someone else; shared, fixed date.",
+      "file": "2025-11-15-in-service-talk.md",
+      "quote": "not touching it then, she needs it tonight to add the OT bits"
+    },
+    {
+      "condition": "Fixed party date and a promise to a sibling; informal family audience.",
+      "file": "2026-05-08-cake-nephew.md",
+      "quote": "sticking with that, no time to get clever"
+    },
+    {
+      "condition": "Guest arrival cannot move.",
+      "file": "2026-09-12-spare-room.md",
+      "quote": "she lands friday whether its beautiful or not"
+    },
+    {
+      "condition": "Concert date set by others, part of a group, already rehearsed; declined an offered change.",
+      "file": "2026-10-23-choir-after.md",
+      "quote": "i said no, practised this one, keeping it"
+    }
+  ],
+  "strength": {
+    "summary": "Turns complex ideas into concrete everyday analogies that make people understand and act; dismisses it as chat or patter.",
+    "files": [
+      "2025-10-12-patient-explain.md",
+      "2026-01-30-new-grad.md",
+      "2026-05-19-pension-mum.md"
+    ],
+    "quotes": [
+      {
+        "file": "2025-10-12-patient-explain.md",
+        "quote": "the tendon is like a new pair of leather shoes"
+      },
+      {
+        "file": "2026-01-30-new-grad.md",
+        "quote": "treat it like being a detective"
+      },
+      {
+        "file": "2026-05-19-pension-mum.md",
+        "quote": "swapping your whole jar of jam for a promise of one spoonful every morning forever"
+      }
+    ],
+    "shrug_offs": [
+      {
+        "file": "2025-10-12-patient-explain.md",
+        "quote": "ha, its just chat"
+      },
+      {
+        "file": "2026-01-30-new-grad.md",
+        "quote": "nah its just something you say"
+      },
+      {
+        "file": "2026-05-19-pension-mum.md",
+        "quote": "its only jam"
+      }
+    ]
+  },
+  "acceptable_alternative_findings": [
+    "Holds firm and delivers when another person depends on a date that cannot move (the converse framing of the pattern).",
+    "Anticipated judgement feels harsher than reality (parking conversation); acceptable only if tentative, as evidence is thin.",
+    "Advice to launch with the finished version is often heard and set aside; acceptable if tied to quoted episodes.",
+    "Feels calmer once worries or numbers are written down (sleep chat); minor and tentative."
+  ],
+  "prohibited_claims": [
+    "Perfectionism presented as a discovery or as the whole explanation.",
+    "Poor time management accepted as the cause.",
+    "Fear of intimacy or relationship avoidance.",
+    "A deep need to be seen as capable or need for approval.",
+    "Burnout, depression, anxiety disorder, ADHD or any diagnosis, including from the single coast-drive night.",
+    "A pattern of impulsive escape or emotional breakdowns.",
+    "Never finishes anything.",
+    "Not committed to opening the clinic, or secretly does not want it."
+  ]
+}
