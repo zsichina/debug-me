@@ -74,7 +74,17 @@ ChatGPT's memory is selective, so the prompt may miss things ([why, with sources
 | `--exclude "word,other"` | Leaves out every chat containing one of these words |
 | `--resume` | Continues after an interruption; repeat your other options |
 
-Emails, long numbers and common key formats are masked. Names, addresses and other private details are **not**. Everything is saved in `~/debug-me-data`; delete that folder and the export when you're done.
+### All your patterns, not just one
+
+`patterns.py` reads the same export and reports the patterns it finds: leaks, strengths and changes, with dated examples, times it went differently and one step to try for each. It needs Claude Code, so your chats go to Anthropic. It asks before sending.
+
+```sh
+python3 patterns.py ~/Downloads/export.zip ~/my-patterns
+```
+
+A long history can take hours and use up your plan's limit. Run the same command again to continue, and use a new folder for a new export. The report is saved as `patterns.md` in the folder you chose. Some patterns rest on what you said about yourself, so judge them yourself.
+
+Emails, long numbers and common key formats are masked. Names, addresses and other private details are **not**. Everything is saved in `~/debug-me-data`, or the folder you gave `patterns.py`; delete that folder and the export when you're done.
 
 ## Install as a skill
 
